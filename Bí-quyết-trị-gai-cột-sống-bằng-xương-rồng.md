@@ -5,7 +5,6 @@ Từ loại cây dùng để làm cảnh, bờ rào ngăn cách, cây xương r�
 
 ### Xương rồng ba chia chữa gai cột sống
 Bạn cần chuẩn bị 1 con cá lóc vừa ăn làm sạch, bỏ ruột. Khoảng 3 đọt non xương rồng rửa sạch bỏ gai, xắt lát mỏng rồi bóp với muối khoảng 2-3 lần để cho hết mủ.
-![Trị gai cột sống bằng cây xương rồng](http://thoáihóađốtsốngcổ.com/wp-content/uploads/2018/05/chua-gai-cot-song-bang-xuong-rong.jpg)
 Cho cá lóc và cả xương rồng đã làm xong vào nồi. Đổ thêm một chén nước, mở lửa riu riu nấu cho đến khi gần cạn nước và cá chín thì tắt bếp, nên nhớ là tuyệt đối không được nêm bất cứ gia vị nào. Ăn hết cá và xương rồng ngay lúc còn nóng cho đỡ ngán, ăn hết trong ngày và không để thừa sang hôm sau. Sử dụng món ăn trên trong vòng 5 ngày liên tiếp sẽ giúp giảm chứng đau nhức do gai cột sống gây ra biến mất.
 
 ### Xương rồng bẹ chữa gai cột sống
@@ -51,4 +50,5 @@ Dùng máy kéo dãn cột sống: Điều trị gai đôi cột sống bằng c
 Dùng nhiệt: Là cách chiếu thấu nhiệt vi sóng hoặc sử dụng tia hồng ngoại để giúp giãn mạch, chống co cứng cơ giúp cột sống phục hồi chức năng tốt.
 Vận động liệu: Thông qua các bài tập đều đặn hàng ngày, hệ xương của cơ thể mà đặc biệt là cột sống lấy lại được sự cân bằng, chuyển hóa chất dinh dưỡng tốt hơn.
 Trên đây là các phương pháp trị gai cột sống từ cấp tính đến mãn tính giúp cho bệnh nhân có thể chủ động hơn trong việc điều trị bệnh gai cột sống. Để biết thêm các phương pháp trị gai cột sống khác các bạn có thể vào website để biết thêm chi tiết
+
 Nguồn: [http://xn--thoihatsngc-m7a0vqp4129aca5e.com/benh-gai-cot-song/bi-quyet-tri-gai-cot-song-bang-xuong-rong/](http://xn--thoihatsngc-m7a0vqp4129aca5e.com/benh-gai-cot-song/bi-quyet-tri-gai-cot-song-bang-xuong-rong/)
